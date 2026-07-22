@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/AbatedDuck">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=762&text=Hello!%20I'm%20AbatedDuck" alt="Hello! I&#39;m AbatedDuck" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=762&text=Hello!%20I'm%20AbatedDuck" alt="Hello! I'm AbatedDuck" />
   </a>
 </p>
 
@@ -34,7 +34,9 @@ Software Engineer/ Gamedev. Working on building portfolio and getting a good sta
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AbatedDuck&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=AbatedDuck&layout=donut-vertical&langs_count=6&theme=transparent">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AbatedDuck&layout=donut-vertical&langs_count=6&theme=transparent" alt="top langs" />
+  </a>
 </p>
 
 ### 💭 Dev Quote
