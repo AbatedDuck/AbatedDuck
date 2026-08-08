@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/AbatedDuck">
+  <a href="https://github.com/AbatedDuckd">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=762&text=Hello!%20I'm%20AbatedDuck" alt="Hello! I'm AbatedDuck" />
   </a>
 </p>
