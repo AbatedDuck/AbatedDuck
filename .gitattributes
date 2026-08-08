@@ -1,2 +1,4 @@
 *.wv linguist-language=JavaScript
+*.wv linguist-detectable=true
 *.wvl linguist-language=JavaScript
+*.wvl linguist-detectable = true
