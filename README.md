@@ -8,7 +8,7 @@
 
 Software Engineer / Gamedev. Working on building portfolio and getting a good start to the computer science world before college. Looking for open work and freelance projects. Reach me at @abatedduck on discord.
 
-🔭 &nbsp;I'm currently working on **My Game Studio's Debut!!!**  
+🔭 &nbsp;I'm currently working on **Learning C++ and expanding portfolio**  
 🌱 &nbsp;Learning **C++**  
 😄 &nbsp;Pronouns: **he/him**
 
